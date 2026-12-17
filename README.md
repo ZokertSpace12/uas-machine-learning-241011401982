@@ -13,4 +13,4 @@
 | Q-Learning | Jalur 10 langkah, total reward 11, tidak melewati lumpur; reward lumpur seimbang = -3 |
 
 ## Cara Menjalankan
-Buka `tugas_UAS.ipynb` lalu pilih *Run All* (library: numpy, pandas, matplotlib; scikit-learn hanya untuk bonus).
+Buka `Irsad Ghani Rahman_241011401982_005TPLM001.ipynb` lalu pilih *Run All* (library: numpy, pandas, matplotlib; scikit-learn hanya untuk bonus).
